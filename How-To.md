@@ -2,7 +2,8 @@ Start by clicking and holding ctrl+shift+i on chrome.
 Choose from one of the options.
 You will be prompted with a multitude of murder movies.
 You can click "Book" or "Share".
-Share is a plugin option.
+Share is a plugin option. 
+*You can only share to a normal email, i.e: @gmail.com not @atu.ie.
 If "Share" is chosen you will be redirected to email whoever you like and it will sent them an email of the movie poster, title and year.
 If "Book" is chosen you will be redirected to a sign-up page. 
 Proceed to type in your details and click "Sign-up".
